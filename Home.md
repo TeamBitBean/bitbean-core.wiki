@@ -1,12 +1,12 @@
 # **BitBean Current Milestones**
 
-February 2015 - Original Dev. Dumps & Abandons
-February 2015 - Team Bean Mobilizes via IRC
-March 2015 - Placeholder Website Launched
-March 2015 - Bean Core Launched & Bean Core Collaboration Infrastructure Operational
-March 2015 - BitBean Forum Launched (cryptos first 'user friendly' forum)
-April 2015 - New Website Launched
-August 2015 - Updated Wallet Released (Windows and Linux 32 & 64 Bit)
+* February 2015 - Original Dev. Dumps & Abandons
+* February 2015 - Team Bean Mobilizes via IRC
+* March 2015 - Placeholder Website Launched
+* March 2015 - Bean Core Launched & Bean Core Collaboration Infrastructure Operational
+* March 2015 - BitBean Forum Launched (cryptos first 'user friendly' forum)
+* April 2015 - New Website Launched
+* August 2015 - Updated Wallet Released (Windows and Linux 32 & 64 Bit)
 
 # **BitBean Current Roadmap**
 
